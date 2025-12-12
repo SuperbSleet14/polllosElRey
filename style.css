@@ -1,0 +1,80 @@
+/* Sección principal con carrusel de fondo fijo */
+.inicio-section {
+  position: relative;
+  height: 100vh;           /* Ocupa toda la altura de la pantalla */
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Carrusel ocupa todo el fondo y no se mueve */
+.inicio-section .carousel,
+.inicio-section .carousel-inner,
+.inicio-section .carousel-item {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+}
+
+/* Imágenes del carrusel: cubren toda el área sin deformarse */
+.inicio-section .carousel-item img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  filter: brightness(70%); /* Oscurecer un poco para resaltar el texto */
+}
+
+/* Texto centrado encima del carrusel */
+.inicio-texto {
+  position: relative;       /* Encima del carrusel */
+  z-index: 2;
+  background: rgba(0, 0, 0, 0.5); 
+  padding: 30px;
+  border-radius: 15px;
+  text-align: center;
+  max-width: 90%;
+}
+
+/* Texto color blanco */
+.inicio-texto h1, 
+.inicio-texto p {
+  color: #fff;
+  margin: 0.5rem 0;
+}
+
+/* Tarjetas (otras secciones) */
+.card-img-top {
+  height: 220px;
+  object-fit: cover;
+  width: 100%;
+  border-top-left-radius: 0.5rem;
+  border-top-right-radius: 0.5rem;
+}
+
+/* Imágenes de promociones */
+.promo-img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 0.5rem;
+}
+
+/* Tarjetas de promoción con altura igual */
+.promo-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+/* Responsive (opcional): texto más pequeño en móviles */
+@media (max-width: 768px) {
+  .inicio-texto h1 {
+    font-size: 1.8rem;
+  }
+  .inicio-texto p {
+    font-size: 1rem;
+  }
+}
